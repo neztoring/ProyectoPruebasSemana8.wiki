@@ -1,4 +1,3 @@
-Welcome to the ProyectoPruebasSemana8 wiki!
 
 
 Estrategia de Pruebas
