@@ -1,7 +1,7 @@
 Integrantes
 --------
-|Integrantes|
-|---------------|
+|Integrantes|Asignación|
+|---------------|----|
 |Alberto Alvarez|
 |Arturo Reyna
 |Miguel Orjuela|
