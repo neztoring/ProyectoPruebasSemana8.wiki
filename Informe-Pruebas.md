@@ -1,3 +1,11 @@
+Integrantes
+--------
+|Integrantes|
+|---------------|
+|Alberto Alvarez|
+|Arturo Reyna
+|Miguel Orjuela|
+|Nestor Pérez|
 
 
 Estrategia de Pruebas
