@@ -34,3 +34,13 @@ Listado de Incidencias
 |18|||
 |19|||
 |20|||
+
+
+Reporte de Issues
+-------------
+En el siguiente enlace se encuentra el reporte de los issues en las herramienta [Github Issues](https://github.com/neztoring/ProyectoPruebasSemana8/issues)
+
+Video
+------
+En el siguiente enlace se encuentra el [video]()
+
