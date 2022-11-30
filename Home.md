@@ -14,7 +14,7 @@ En el siguiente enlace se encuentra el documento de la [Estrategia de Pruebas](h
 
 Inventario de Pruebas Manuales
 -------
-
+ En el siguiente enlace se encuentra el documento con las [Pruebas Exploratorias]()
 
 
 Listado de Incidencias
