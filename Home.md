@@ -7,3 +7,30 @@ En el siguiente enlace se encuentra el documento de la [Estrategia de Pruebas](h
 
 Inventario de Pruebas Manuales
 -------
+
+
+
+Listado de Incidencias
+-----------
+||Incidencia|Estrategia|
+|-|----------|----------|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
+|7|||
+|8|||
+|9|||
+|10|||
+|11|||
+|12|||
+|13|||
+|14|||
+|15|||
+|16|||
+|17|||
+|18|||
+|19|||
+|20|||
