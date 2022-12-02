@@ -21,9 +21,9 @@ Listado de Incidencias
 -----------
 ||Incidencia|Estrategia|
 |-|----------|----------|
-|1|||
-|2|||
-|3|||
+|1|#2 Actualizar Tag con Meta data e ingresando en el campo Canonical URL un dato inválido|Pruebas e2e|
+|2|#3 Actualizar/Crear Tag con Facebook Tittle con longitud superior a 384|Pruebas e2e|
+|3|$4 Login - Error al enviar correo en la recuperación de contraseña|Pruebas e2e|
 |4|||
 |5|||
 |6|||
