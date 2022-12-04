@@ -37,7 +37,7 @@ Listado de Incidencias
 |14|#17 En la funcionalidad "Import Members"  si el email del csv no tiene el formato correcto el sistema no permite cargar el archivo y no muestra el motivo del error|Pruebas Manuales|
 |15|#18 En la funcionalidad "Import Members" al cargar el archivo .csv si el valor del campo email corresponde a un miembro existente el sistema debe permitir cargar el archivo y actualizar el miembro en el sistema.|Pruebas Manuales|
 |16|#19 La funcionalidad "Import Members" no permite cargar el archivo .csv  con miembros nuevos|Pruebas Manuales|
-|17|||
+|17|#20 Login no muestra mensaje de Email Address inválido|Pruebas e2e|
 |18|||
 |19|||
 |20|||
