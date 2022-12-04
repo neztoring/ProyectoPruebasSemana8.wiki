@@ -38,7 +38,7 @@ Listado de Incidencias
 |15|[#18](https://github.com/neztoring/ProyectoPruebasSemana8/issues/18) En la funcionalidad "Import Members" al cargar el archivo .csv si el valor del campo email corresponde a un miembro existente el sistema debe permitir cargar el archivo y actualizar el miembro en el sistema.|Pruebas Manuales|
 |16|[#19](https://github.com/neztoring/ProyectoPruebasSemana8/issues/19) La funcionalidad "Import Members" no permite cargar el archivo .csv  con miembros nuevos|Pruebas Manuales|
 |17|[#20](https://github.com/neztoring/ProyectoPruebasSemana8/issues/20) Login no muestra mensaje de Email Address inválido|Pruebas e2e|
-|18|[#21](https://github.com/neztoring/ProyectoPruebasSemana8/issues/21) Crear Page sin titulo|Pruebas e2e|
+|18|[#21](https://github.com/neztoring/ProyectoPruebasSemana8/issues/21) No se muestran todos los tags asignados a una page|Pruebas e2e|
 |19|[#22](https://github.com/neztoring/ProyectoPruebasSemana8/issues/22) Actualizar url page- Se publica con el primer título asignado|Pruebas e2e|
 |20|||
 
