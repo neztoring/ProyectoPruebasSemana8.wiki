@@ -40,7 +40,7 @@ Listado de Incidencias
 |17|[#20](https://github.com/neztoring/ProyectoPruebasSemana8/issues/20) Login no muestra mensaje de Email Address inválido|Pruebas e2e|
 |18|[#21](https://github.com/neztoring/ProyectoPruebasSemana8/issues/21) No se muestran todos los tags asignados a una page|Pruebas e2e|
 |19|[#22](https://github.com/neztoring/ProyectoPruebasSemana8/issues/22) Actualizar url page- Se publica con el primer título asignado|Pruebas e2e|
-|20|||
+|20||[#23](https://github.com/neztoring/ProyectoPruebasSemana8/issues/23) Member - No se muestra advertencia al crear un miembro con el email del administrador|
 
 
 Reporte de Issues
