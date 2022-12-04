@@ -33,7 +33,7 @@ Listado de Incidencias
 |10|#7 Profile - No hay advertencia al cambiar el email del perfil|Pruebas e2e|
 |11|#8 Member - Se permite cambiar el email del administrador desde el menu de miembros sin cambiar el email del perfil|Pruebas e2e|
 |12|#10 Crear Cuenta Miembro con formato de correo incorrecto|Pruebas e2e|
-|13|||
+|13|#16 En la opción "Invite a new staff user" la validación del email no se hace cuando pierde el foco del campo Email address|Pruebas Manuales|
 |14|||
 |15|||
 |16|||
