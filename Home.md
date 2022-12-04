@@ -38,8 +38,8 @@ Listado de Incidencias
 |15|#18 En la funcionalidad "Import Members" al cargar el archivo .csv si el valor del campo email corresponde a un miembro existente el sistema debe permitir cargar el archivo y actualizar el miembro en el sistema.|Pruebas Manuales|
 |16|#19 La funcionalidad "Import Members" no permite cargar el archivo .csv  con miembros nuevos|Pruebas Manuales|
 |17|#20 Login no muestra mensaje de Email Address inválido|Pruebas e2e|
-|18|||
-|19|||
+|18|#21 Crear Page sin titulo|Pruebas e2e|
+|19|#22 Actualizar url page- Se publica con el primer título asignado|Pruebas e2e|
 |20|||
 
 
