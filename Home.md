@@ -1,7 +1,7 @@
 Integrantes
 --------
-|Integrantes|Asignación|
-|---------------|----|
+|Integrantes|
+|---------------|
 |Alberto Alvarez|
 |Arturo Reyna
 |Miguel Orjuela|
@@ -28,7 +28,7 @@ Listado de Incidencias
 |5|#13 Crear Tag con la configuración básica con imagenes de tamaño grande|Pruebas Manuales|
 |6|#9 Integration - Se permite meter integraciones con el mismo nombre|Pruebas e2e|
 |7|#7 Profile - No hay advertencia al cambiar el email del perfil|Pruebas e2e|
-|8|||
+|8|#14 La funcionalidad Cambiar Password permite ingresar el mismo password en el nuevo|Pruebsa e2e|
 |9|||
 |10|||
 |11|||
