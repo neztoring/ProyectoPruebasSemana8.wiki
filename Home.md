@@ -30,9 +30,9 @@ Listado de Incidencias
 |7|#7 Profile - No hay advertencia al cambiar el email del perfil|Pruebas e2e|
 |8|#14 La funcionalidad Cambiar Password permite ingresar el mismo password en el nuevo|Pruebsa e2e|
 |9|#15 Crear Tag duplicado con el mismo nombre|Pruebas e2e|
-|10|||
-|11|||
-|12|||
+|10|#7 Profile - No hay advertencia al cambiar el email del perfil|Pruebas e2e|
+|11|#8 Member - Se permite cambiar el email del administrador desde el menu de miembros sin cambiar el email del perfil|Pruebas e2e|
+|12|#10 Crear Cuenta Miembro con formato de correo incorrecto|Pruebas e2e|
 |13|||
 |14|||
 |15|||
