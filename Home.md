@@ -24,10 +24,10 @@ Listado de Incidencias
 |1|#2 Actualizar Tag con Meta data e ingresando en el campo Canonical URL un dato inválido|Pruebas e2e|
 |2|#3 Actualizar/Crear Tag con Facebook Tittle con longitud superior a 384|Pruebas e2e|
 |3|#4 Login - Error al enviar correo en la recuperación de contraseña|Pruebas e2e|
-|4|||
-|5|||
-|6|||
-|7|||
+|4|#12 Crear un page sin titulo|Prueba e2e|
+|5|#13 Crear Tag con la configuración básica con imagenes de tamaño grande|Pruebas Manuales|
+|6|#9 Integration - Se permite meter integraciones con el mismo nombre|Pruebas e2e|
+|7|#7 Profile - No hay advertencia al cambiar el email del perfil|Pruebas e2e|
 |8|||
 |9|||
 |10|||
