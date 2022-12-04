@@ -47,7 +47,16 @@ Reporte de Issues
 -------------
 En el siguiente enlace se encuentra el reporte de los issues en las herramienta [Github Issues](https://github.com/neztoring/ProyectoPruebasSemana8/issues)
 
+
+Instrucciones para la ejecución de las pruebas
+-------------
+
+En el siguiente enlace en el readme se encuentran las instrucciones para la ejecución de las pruebas
+https://github.com/neztoring/ProyectoPruebasSemana8
+
+
 Video
 ------
 En el siguiente enlace se encuentra el [video]()
+
 
