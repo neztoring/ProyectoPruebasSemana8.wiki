@@ -34,7 +34,7 @@ Listado de Incidencias
 |11|#8 Member - Se permite cambiar el email del administrador desde el menu de miembros sin cambiar el email del perfil|Pruebas e2e|
 |12|#10 Crear Cuenta Miembro con formato de correo incorrecto|Pruebas e2e|
 |13|#16 En la opción "Invite a new staff user" la validación del email no se hace cuando pierde el foco del campo Email address|Pruebas Manuales|
-|14|||
+|14|#17 En la funcionalidad "Import Members"  si el email del csv no tiene el formato correcto el sistema no permite cargar el archivo y no muestra el motivo del error|Pruebas Manuales|
 |15|||
 |16|||
 |17|||
