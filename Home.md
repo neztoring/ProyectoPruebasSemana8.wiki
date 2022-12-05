@@ -104,6 +104,6 @@ https://github.com/neztoring/ProyectoPruebasSemana8
 
 ## 6. Video
 ------
-En el siguiente enlace se encuentra el [video]()
+En el siguiente enlace se encuentra el [video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_orjuela73_uniandes_edu_co/Efg9Y5q58zdJtcxUX2FCRs8BqHlMrFt0ICLDvSiYb99Pdw?e=LxWsE9)
 
 
