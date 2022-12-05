@@ -8,11 +8,11 @@ Integrantes
 |Nestor Pérez|
 
 
-Estrategia de Pruebas
+## 1. Estrategia de Pruebas
 -----
 En el siguiente enlace se encuentra el documento de la [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/n_pereze_uniandes_edu_co/EbeF3hTlGlJBpgLAvAf96r8B52xPFgXwFGY8W5aEw7KMRw?e=4ctotS)
 
-Inventario de Pruebas Manuales
+## 2. Inventario de Pruebas Manuales
 -------
 |ID|Funcionalidad|Tipo de escenario|Nombre del escenario|Reportado como incidencia|
 |-|----------|----------|----------|----------|
@@ -64,7 +64,7 @@ Inventario de Pruebas Manuales
 
  En el siguiente enlace se encuentra el documento con las [Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_orjuela73_uniandes_edu_co/EYiu1pEvA9pItqdwjEJsK-MBfydQfC9Rhs2_iGB4OdoFlQ?e=cgDjrS)
 
-Listado de Incidencias
+## 3. Listado de Incidencias
 -----------
 ||Incidencia|Estrategia|
 |-|----------|----------|
@@ -90,19 +90,19 @@ Listado de Incidencias
 |20|[#23](https://github.com/neztoring/ProyectoPruebasSemana8/issues/23) Member - No se muestra advertencia al crear un miembro con el email del administrador| Pruebas e2e|
 
 
-Reporte de Issues
+## 4. Reporte de Issues
 -------------
 En el siguiente enlace se encuentra el reporte de los issues en las herramienta [Github Issues](https://github.com/neztoring/ProyectoPruebasSemana8/issues)
 
 
-Instrucciones para la ejecución de las pruebas
+## 5. Instrucciones para la ejecución de las pruebas
 -------------
 
 En el siguiente enlace en el readme se encuentran las instrucciones para la ejecución de las pruebas
 https://github.com/neztoring/ProyectoPruebasSemana8
 
 
-Video
+## 6. Video
 ------
 En el siguiente enlace se encuentra el [video]()
 
