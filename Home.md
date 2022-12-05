@@ -62,10 +62,7 @@ Inventario de Pruebas Manuales
 |MANUAL-044|Editar post|Positivo|Editar un nuevo post||
 |MANUAL-045|Despublicar post|Positivo|Despublica un post||
 
-
-
- En el siguiente enlace se encuentra el documento con las [Pruebas Exploratorias]()
-
+ En el siguiente enlace se encuentra el documento con las [Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_orjuela73_uniandes_edu_co/EYiu1pEvA9pItqdwjEJsK-MBfydQfC9Rhs2_iGB4OdoFlQ?e=cgDjrS)
 
 Listado de Incidencias
 -----------
